@@ -2,3 +2,5 @@
 .tokensave/
 .codegraph/
 .yolo-telemetry.db
+.env
+originals/

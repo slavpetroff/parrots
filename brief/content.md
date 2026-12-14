@@ -215,3 +215,8 @@ New lines written for the pitch (not his words; he must approve them):
 - Comic panel: „Дзън!“, „Мое!“.
 
 Shop photos (`shop-*.webp`) are from his live shop pages.
+
+Second pass (2026-12-14): no imperative lines (he does not like commands). „Чети. Питай. Тук сме.“
+became „Оставаме до теб. И след първия ден.“; buttons say where they lead („Към теста“,
+„Към контактите“, „Имаш въпрос?“). The cut-out birds in section 2, the comic panel and the quiz
+were replaced with generated pictures (`site/shared/photos/gen/`); the owner must approve them.
