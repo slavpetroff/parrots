@@ -104,7 +104,7 @@ mark { background: linear-gradient(transparent 56%, var(--sun) 56%, var(--sun) 9
   box-shadow: 0 8px 30px rgba(22, 48, 27, .12);
 }
 /* the mark: one old-book capital for both words, in the gold of his logo */
-.brand { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); }
+.brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); }
 .brand-v { width: auto; height: 46px; }
 .brand-w { display: grid; font-weight: 900; font-size: 14px; line-height: 1.12; letter-spacing: .1em; text-transform: uppercase; }
 .menu { grid-column: 1 / -1; grid-row: 2; display: flex; gap: 2px 16px; font-weight: 800; font-size: 14.5px; overflow-x: auto; scrollbar-width: none; }
