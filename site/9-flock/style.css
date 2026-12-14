@@ -145,11 +145,11 @@ mark { background: linear-gradient(transparent 56%, var(--sun) 56%, var(--sun) 9
 }
 .s1-blur { display: none; }
 .peek { display: none; }
-.s1-photo { position: absolute; z-index: -2; inset: 0 0 auto 0; width: 100%; height: auto; aspect-ratio: 1155 / 1180; object-fit: cover; object-position: 36% 50%; animation: settle 2.2s var(--ease) both; transform-origin: 50% 30%; }
-.s1-fade { position: absolute; z-index: -1; inset: 0 0 auto 0; aspect-ratio: 1155 / 1182; background: linear-gradient(180deg, rgba(255, 255, 255, 0) 72%, var(--white) 99%); }
+.s1-photo { position: absolute; z-index: -2; inset: 92px 0 auto 0; width: 100%; height: auto; aspect-ratio: 1155 / 1180; object-fit: cover; object-position: 50% 10%; animation: settle 2.2s var(--ease) both; transform-origin: 50% 30%; }
+.s1-fade { position: absolute; z-index: -1; inset: 92px 0 auto 0; aspect-ratio: 1155 / 1182; background: linear-gradient(180deg, rgba(255, 255, 255, 0) 72%, var(--white) 99%); }
 @keyframes settle { from { transform: scale(1.12); } to { transform: none; } }
 
-.s1-text { margin-top: calc(94vw - 6px); }
+.s1-text { margin-top: calc(94vw + 86px); }
 h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 .s1-lead { max-width: 27em; color: var(--soft); font-size: 18px; font-weight: 700; margin-bottom: 24px; }
 .s1-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-bottom: 28px; }
@@ -400,9 +400,9 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .top { padding: 10px 12px 6px 20px; }
   .menu { gap: 22px; }
   .s1-card { padding: 0 40px 40px; }
-  .s1-photo { aspect-ratio: 16 / 10; object-position: 30% 40%; }
+  .s1-photo { aspect-ratio: 16 / 10; object-position: 50% 22%; }
   .s1-fade { aspect-ratio: 16 / 10.05; }
-  .s1-text { margin-top: 56vw; }
+  .s1-text { margin-top: calc(56vw + 92px); }
   h1 { font-size: clamp(64px, 9vw, 92px); }
   .flock { overflow: visible; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
   .doors ul { grid-template-columns: repeat(3, 1fr); }
@@ -454,7 +454,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .s1 { padding: 20px; }
   .s1-card { min-height: min(100svh - 40px, 1100px); padding: 140px clamp(44px, 3.4vw, 80px) clamp(44px, 3vw, 64px); justify-content: flex-end; background: linear-gradient(120deg, var(--white) 30%, var(--tint)); }
   /* the photo owns its half of the card, edge to edge: one clean curve, nothing blurred */
-  .s1-photo { inset: 0 0 0 auto; width: 54%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 38% 50%; border-radius: 42% 0 0 30% / 58% 0 0 42%; animation: none; }
+  .s1-photo { inset: 0 0 0 auto; width: 54%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 40%; border-radius: 42% 0 0 30% / 58% 0 0 42%; animation: none; }
   .s1-fade { display: none; }
   /* the words grow with the screen, so the left half is always full */
   .s1-text { margin-top: 0; width: 43%; }
