@@ -104,8 +104,8 @@ mark { background: linear-gradient(transparent 56%, var(--sun) 56%, var(--sun) 9
   box-shadow: 0 8px 30px rgba(22, 48, 27, .12);
 }
 /* the mark: one old-book capital for both words, in the gold of his logo */
-.brand { display: inline-flex; align-items: center; gap: 3px; color: var(--ink); }
-.brand-v { font-family: var(--serif); font-weight: 900; font-size: 46px; line-height: .78; color: var(--gold); text-shadow: 1px 1px 0 var(--gold-ink); padding-bottom: 4px; }
+.brand { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); }
+.brand-v { width: auto; height: 46px; }
 .brand-w { display: grid; font-weight: 900; font-size: 14px; line-height: 1.12; letter-spacing: .1em; text-transform: uppercase; }
 .menu { grid-column: 1 / -1; grid-row: 2; display: flex; gap: 2px 16px; font-weight: 800; font-size: 14.5px; overflow-x: auto; scrollbar-width: none; }
 .menu::-webkit-scrollbar { display: none; }
@@ -359,7 +359,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 .foot { background: var(--tint); padding: 60px 0 96px; border-radius: var(--r) var(--r) 0 0; }
 .foot-top { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 24px; }
 .foot-brand { grid-column: 1 / -1; }
-.foot .brand-v { color: var(--gold-ink); text-shadow: none; font-size: 64px; }
+.foot .brand-v { height: 76px; }
 .foot .brand-w { font-size: 19px; }
 .foot-brand p { max-width: 22em; margin: 16px 0 20px; font-weight: 700; color: var(--soft); }
 .foot-social { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -418,7 +418,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   body { font-size: 18px; }
 
   .top { top: 38px; left: 44px; right: 44px; grid-template-columns: auto 1fr auto; gap: 30px; padding: 8px 10px 8px 24px; border-radius: 99px; }
-  .brand-v { font-size: 52px; }
+  .brand-v { height: 54px; }
   .brand-w { font-size: 15px; }
   .menu { grid-column: auto; grid-row: auto; justify-content: center; gap: 38px; font-size: 16px; overflow: visible; }
   .ask { min-height: 50px; padding: 0 24px; font-size: 16px; }
