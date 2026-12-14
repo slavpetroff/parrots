@@ -241,11 +241,15 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 /* the birds and their two comic marks share one box, so the marks keep their place against the picture at every size */
 .duo { position: absolute; z-index: 1; right: 3%; bottom: 10px; width: 88%; container-type: inline-size; }
 .duo img { width: 100%; max-width: none; }
-.boom { position: absolute; z-index: 2; display: grid; place-items: center; font-weight: 900; line-height: 1; color: var(--ink); background-size: 100% 100%; background-repeat: no-repeat; }
+.boom { position: absolute; z-index: 2; height: auto; overflow: visible; }
+.boom polygon, .boom path { stroke: var(--ink); stroke-width: 5; stroke-linejoin: round; }
+.boom text { font-family: var(--font); font-weight: 900; text-anchor: middle; fill: var(--ink); }
 /* a noise: the spiky burst sits on the toy, not on a beak */
-.boom-a { left: -3%; top: 70%; width: 22%; aspect-ratio: 200 / 160; font-size: 4.6cqw; rotate: -10deg; transform-origin: 70% 30%; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' preserveAspectRatio='none'%3E%3Cpolygon points='100,8 114,32 136,22 139,42 172,35 156,59 181,66 163,80 190,96 156,101 165,120 139,118 140,145 114,128 100,145 86,128 60,145 61,118 35,120 44,101 10,96 37,80 19,66 44,59 28,35 61,42 64,22 86,32' fill='%23f8d840' stroke='%2316301b' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+.boom-a { left: -3%; top: 70%; width: 22%; rotate: -10deg; transform-origin: 70% 30%; }
+.boom-a polygon { fill: var(--sun); }
 /* a voice: the balloon's tail ends at the open beak of the bird that chases */
-.boom-b { left: 31.5%; top: 17%; width: 19%; aspect-ratio: 200 / 150; padding-bottom: 4.2%; font-size: 4.4cqw; transform-origin: 70% 100%; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' preserveAspectRatio='none'%3E%3Cpath d='M100 6C45 6 8 30 8 60s37 54 92 54c7 0 14 0 20-1l22 31-3-37c32-9 53-26 53-47 0-30-37-54-92-54Z' fill='%23fff' stroke='%2316301b' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+.boom-b { left: 31.5%; top: 17%; width: 19%; transform-origin: 70% 100%; }
+.boom-b path { fill: var(--white); }
 .js .chaos .duo { transform: translateX(26%); opacity: 0; transition: transform 1.1s var(--ease) .2s, opacity .5s .2s; }
 .js .chaos.in .duo { transform: none; opacity: 1; }
 .js .chaos .boom { scale: 0; transition: scale .5s var(--ease) 1.1s; }
@@ -580,11 +584,12 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 
 /* ---------- calm mode ---------- */
 /* wide screens: the page below the hero grows as one piece, so it always fills the screen the way it does on a laptop */
-@media (min-width: 1600px) { .step:not(.s1), .foot { zoom: 1.12; } }
-@media (min-width: 1800px) { .step:not(.s1), .foot { zoom: 1.26; } }
-@media (min-width: 2000px) { .step:not(.s1), .foot { zoom: 1.4; } }
-@media (min-width: 2300px) { .step:not(.s1), .foot { zoom: 1.6; } }
-@media (min-width: 2600px) { .step:not(.s1), .foot { zoom: 1.8; } }
+/* wide screens: the page grows mostly by getting wider, and only a little by getting bigger */
+@media (min-width: 1600px) { .step:not(.s1) .wrap, .foot .wrap { width: min(1320px, 100% - 2 * var(--gut)); } }
+@media (min-width: 1800px) { .step:not(.s1), .foot { zoom: 1.07; } .step:not(.s1) .wrap, .foot .wrap { width: min(1400px, 100% - 2 * var(--gut)); } }
+@media (min-width: 2000px) { .step:not(.s1), .foot { zoom: 1.13; } .step:not(.s1) .wrap, .foot .wrap { width: min(1470px, 100% - 2 * var(--gut)); } }
+@media (min-width: 2300px) { .step:not(.s1), .foot { zoom: 1.22; } .step:not(.s1) .wrap, .foot .wrap { width: min(1540px, 100% - 2 * var(--gut)); } }
+@media (min-width: 2600px) { .step:not(.s1), .foot { zoom: 1.32; } .step:not(.s1) .wrap, .foot .wrap { width: min(1620px, 100% - 2 * var(--gut)); } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
