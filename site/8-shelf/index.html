@@ -84,6 +84,11 @@
         </ul>
       </div>
 
+      <div class="peek" aria-hidden="true">
+        <img class="peek-back" src="../shared/photos/gen/quiz-valnist.webp" width="1024" height="1024" alt="">
+        <img class="peek-front" src="../shared/photos/gen/quiz-korela.webp" width="1024" height="1024" alt="">
+      </div>
+
       <a class="tag" href="https://valnistivalnenia.com/papagali">
         <img src="../shared/photos/cut-nerazdelki-na-klon.webp" alt="" width="120" height="120">
         <span><b>Неразделка</b><i lang="la">Agapornis fischeri</i></span>
@@ -433,6 +438,7 @@
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
     birds.forEach(function (b, i) {
       b.addEventListener('mouseenter', function () { stop(); open(i); });
+      b.addEventListener('click', function () { stop(); open(i); });
       b.addEventListener('focusin', function () { stop(); open(i); });
     });
     flock.addEventListener('touchstart', stop, { passive: true });
