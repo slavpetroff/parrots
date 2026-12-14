@@ -311,11 +311,9 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 
 /* the rest come as cards in the post: photo and words on one sheet */
 .cards { display: grid; grid-auto-rows: 1fr; gap: 26px; margin-top: 50px; }
-/* each review is a letter: a photo, ruled paper, a stamp, a signature. A click opens it and the bird it is about looks over the top. */
-.card { position: relative; isolation: isolate; display: grid; border-radius: 26px; border: 2px solid var(--line); cursor: pointer; transition: rotate .5s var(--ease), translate .5s var(--ease), scale .55s var(--ease), box-shadow .55s var(--ease), border-color .3s; }
-.card:hover { rotate: 0deg; translate: 0 -6px; }
-.card:focus-visible { outline: 3px solid var(--green-deep); outline-offset: 4px; }
-.card.open { rotate: 0deg; translate: 0 0; scale: 1.05; z-index: 5; border-color: var(--ink); box-shadow: 0 30px 60px rgba(22, 48, 27, .22); }
+/* each review is a letter: a photo, ruled paper, a stamp, a signature. On hover the bird it is about looks over the top. */
+.card { position: relative; isolation: isolate; display: grid; border-radius: 26px; border: 2px solid var(--line); transition: rotate .5s var(--ease), translate .5s var(--ease), scale .55s var(--ease), box-shadow .55s var(--ease), border-color .3s; }
+.card:hover { rotate: 0deg; translate: 0 -6px; scale: 1.03; z-index: 5; border-color: var(--ink); box-shadow: 0 30px 60px rgba(22, 48, 27, .22); }
 .card-pic { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; border-radius: 24px 24px 0 0; }
 .card blockquote { --lh: 1.7; padding: 22px 22px 20px; background: var(--paper); border-radius: 0 0 24px 24px; display: flow-root; }
 .card blockquote p { font-weight: 800; font-size: 17.5px; line-height: var(--lh); background-image: linear-gradient(to bottom, transparent calc(100% - 2px), var(--line) calc(100% - 2px)); background-size: 100% calc(var(--lh) * 1em); }
@@ -330,8 +328,8 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 .card-bird { position: absolute; z-index: -1; top: 0; width: 120px; height: auto; max-width: none; transform: translateY(6%); transition: transform .7s var(--ease); pointer-events: none; }
 .card[data-side="left"] .card-bird { left: 7%; }
 .card[data-side="right"] .card-bird { right: 7%; }
-.card.open .card-bird { transform: translateY(-80%) rotate(-3deg); transition-delay: .18s; }
-.card[data-side="right"].open .card-bird { transform: translateY(-80%) rotate(3deg); }
+.card:hover .card-bird { transform: translateY(-80%) rotate(-3deg); transition-delay: .18s; }
+.card[data-side="right"]:hover .card-bird { transform: translateY(-80%) rotate(3deg); }
 .s4-more { margin-top: 44px; text-align: center; }
 
 /* ---------- 05 we are here ---------- */
@@ -539,7 +537,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .card:nth-child(3) blockquote { padding: 40px 48px; }
   .stamp { width: 84px; }
   .card-bird { width: 170px; }
-  .card:nth-child(3).open { scale: 1.03; }
+  .card:nth-child(3):hover { scale: 1.02; }
   .s4-more { margin-top: 60px; }
 
   .s5 { padding: 130px 0 150px; }
