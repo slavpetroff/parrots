@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Вълнисти Вълнения · седем вида на началната страница</title>
+<title>Вълнисти Вълнения · новата начална страница</title>
 <style>
   body { margin: 0; padding: clamp(20px, 4vw, 64px); font: 17px/1.5 system-ui, sans-serif; background: #16181a; color: #f1f1ee; }
   h1 { margin: 0 0 6px; font-size: clamp(28px, 4vw, 52px); letter-spacing: -.02em; }
@@ -15,11 +15,22 @@
   .shot { height: 260px; overflow: hidden; }
   b { display: block; padding: 16px 20px 2px; font-size: 20px; }
   span { display: block; padding: 0 20px 18px; color: #a9aaa4; font-size: 15px; }
+  h2 { margin: 72px 0 6px; font-size: clamp(22px, 2.6vw, 32px); letter-spacing: -.01em; }
+  .new { grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); }
+  .new .shot { height: 340px; }
+  .new iframe { width: 250%; transform: scale(.4); height: 860px; }
 </style>
 </head>
 <body>
-<h1>Седем вида. Една начална страница.</h1>
-<p>Едни и същи птици и една и съща история, разказани по седем различни начина. Отворете всеки, превъртете до долу и изберете този, който усещате като свой.</p>
+<h1>Новият вид. Два варианта.</h1>
+<p>Направен е върху вид 3, с вашите бележки: светли цветове, зеленото и старото злато от логото, магазинът на първо място, без телефон в секциите. Двата варианта се различават само в третата секция. Отворете ги, превъртете до долу и изберете.</p>
+<ol class="new">
+  <li><a href="8-shelf/"><div class="shot"><iframe src="8-shelf/" title="" loading="lazy" tabindex="-1"></iframe></div><b>А · Рафтовете</b><span>Въртележката показва магазина: храни, клетки, играчки. Папагалите са в „Развъдник“.</span></a></li>
+  <li><a href="9-flock/"><div class="shot"><iframe src="9-flock/" title="" loading="lazy" tabindex="-1"></iframe></div><b>Б · Петимата</b><span>Въртележката показва петте вида. Магазинът е в три врати под нея.</span></a></li>
+</ol>
+
+<h2>Първите седем вида</h2>
+<p>За сравнение. Новият вид стъпва на 3 и взима части от 1 и 6.</p>
 <ol>
   <li><a href="1-haven/"><div class="shot"><iframe src="1-haven/" title="" loading="lazy" tabindex="-1"></iframe></div><b>1 · Дом</b><span>Писмо от развъдника: хартия, снимки и почерк.</span></a></li>
   <li><a href="2-sun/"><div class="shot"><iframe src="2-sun/" title="" loading="lazy" tabindex="-1"></iframe></div><b>2 · Слънце</b><span>Енциклопедия на едно приятелство, със слънце на всяка страница.</span></a></li>

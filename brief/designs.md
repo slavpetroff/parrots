@@ -42,3 +42,15 @@ of using pictures and its own motion. Two looks never share a section layout.
 - Quiet and emotional (the "heart" side): 2, 6, 7.
 - Bird as the hero, one strong picture: 1, 3, 4, 9.
 - Loud and energetic (the "hook" side): 5, 8, 10.
+
+## Round two (2026-12-14): one look, two variants
+
+Built on look 3, from the owner's notes in `notes.md`. Light palette from his logo.
+
+| Folder | Idea | Third section |
+|---|---|---|
+| `site/8-shelf/` | Everything for your parrot | The carousel shows the three shop shelves |
+| `site/9-flock/` | Everything for your parrot | The carousel shows the five birds; the shop is three doors under it |
+
+Taken from look 1: review cards with a stamp and a signature. Taken from look 6: birds that
+step out of their frame, and the "little chaos" line, now a comic panel with hanging toys.

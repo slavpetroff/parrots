@@ -186,3 +186,32 @@ the hand enters from the right edge) · `cut-dva-valnisti-papagala.webp` (yellow
 `cut-valnist-papagal-niki.webp` · `cut-valnist-papagal-sin.webp` ·
 `cut-valnist-papagal-selekciya-zhalt-na-klon.webp` · `cut-korela-na-pianoto.webp` ·
 `cut-korela-siva.webp` (small) · `cut-pirura-molina-ananas.webp` · `cut-nerazdelki-na-klon.webp`.
+
+## Owner feedback (2026-12-14) and what changed
+
+Source: `notes.md`. He liked looks 1, 3 and 6; look 3 the most. The new look is built on 3.
+
+- The home page leads with the shop (food, cages, toys). Parrots for sale are not shown
+  directly; they live behind the menu item „Развъдник“.
+- Menu: Магазин · Развъдник · Статии · За нас · Контакти + button „Попитай ни“.
+- No phone number in any section. Contact goes through the page „Контакти“ (form), which
+  does not exist on the live site yet.
+- No photo of the owner on the home page. The birds are the heroes.
+- Light colours, strong contrast. Green of the bird's body and old gold from his logo,
+  yellow of the bird's head as the marker.
+- Mark: one old-book capital „В“ for both words (also his initials, В. В.).
+- Quiz block: no list of questions. One minute, five questions, pictures of birds.
+- Reviews: one big photo first, the rest as cards (photo and words on one sheet, as in look 1).
+- The contact block shows the five birds on a branch (`razvaden-centar-banner.webp`).
+
+New lines written for the pitch (not his words; he must approve them):
+
+- Hook: „Всичко за твоя папагал.“ / „Храни, клетки и играчки, избрани от хора, които
+  отглеждат папагали всеки ден. С любов към птиците.“
+- Shelves: „Храна, дом и игра. Избрани за птицата.“
+- Quiz: „Само една минута“ / „Пет въпроса. Един папагал за теб.“
+- Contact: „За храната, за клетката, за характера на птицата. Пиши ни и ще ти отговорим
+  като на приятел.“
+- Comic panel: „Дзън!“, „Мое!“.
+
+Shop photos (`shop-*.webp`) are from his live shop pages.
