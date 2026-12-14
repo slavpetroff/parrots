@@ -159,7 +159,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 .play:hover .play-ring { background: var(--green); color: var(--ink); }
 
 .chips { display: flex; gap: 8px; margin-bottom: 24px; }
-.chips li { flex: 1 1 0; max-width: 132px; animation: chip .9s var(--ease) both; }
+.chips li { flex: 1 1 0; max-width: 132px; display: grid; animation: chip .9s var(--ease) both; }
 .chips li:nth-child(1) { animation-delay: .5s; }
 .chips li:nth-child(2) { animation-delay: .6s; }
 .chips li:nth-child(3) { animation-delay: .7s; }
@@ -215,13 +215,16 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   background: var(--white);
   padding: 150px 22px 240px;
 }
-/* halftone, as in print: the dots are dense where the toys and the birds are, and thin out to clean paper where the words are */
+/* halftone over the whole panel, and action rays behind the birds */
 .chaos::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background-image: radial-gradient(circle, rgba(248, 216, 64, .85) 2.6px, transparent 2.8px);
   background-size: 18px 18px;
-  -webkit-mask-image: linear-gradient(180deg, #000 0, transparent 30%, transparent 68%, #000 100%);
-  mask-image: linear-gradient(180deg, #000 0, transparent 30%, transparent 68%, #000 100%);
+}
+.chaos::after {
+  content: ""; position: absolute; z-index: -1; right: -20%; bottom: -60%; width: 110%; aspect-ratio: 1;
+  background: repeating-conic-gradient(from 0deg, rgba(248, 216, 64, .5) 0 7deg, transparent 7deg 14deg);
+  -webkit-mask-image: radial-gradient(circle, #000 20%, transparent 68%); mask-image: radial-gradient(circle, #000 20%, transparent 68%);
 }
 .toys { position: absolute; top: 0; left: 4%; right: 4%; display: flex; justify-content: space-between; align-items: flex-start; }
 .toys li { width: 21%; mix-blend-mode: multiply; transform-origin: 50% 0; animation: swing 4.2s ease-in-out infinite; }
@@ -230,7 +233,8 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 .toys li:nth-child(4) { animation-duration: 4.6s; animation-delay: -.6s; }
 .toys img { width: 100%; height: 132px; object-fit: contain; object-position: 50% 0; }
 @keyframes swing { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
-.chaos-text { position: relative; z-index: 2; }
+/* the narrator's box of a comic page: paper, an ink line, a hard shadow */
+.chaos-text { position: relative; z-index: 2; background: var(--white); border: 3px solid var(--ink); border-radius: 4px; box-shadow: 7px 7px 0 var(--ink); padding: 22px 22px 24px; rotate: -1deg; }
 .chaos-big { font-weight: 900; font-size: clamp(30px, 4.6vw, 58px); line-height: 1.06; letter-spacing: -.02em; margin-bottom: 16px; text-wrap: balance; }
 .chaos-p { max-width: 24em; font-weight: 700; font-size: 18px; color: var(--ink); margin-bottom: 20px; }
 .boom {
@@ -273,14 +277,14 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 .tags a:hover { background: var(--sun); }
 
 /* the test: one minute, five questions, five birds waiting */
-.quiz { position: relative; margin-top: 56px; background: var(--green); color: var(--ink); border-radius: var(--r); padding: 34px 22px 30px; display: grid; gap: 84px; }
+.quiz { position: relative; margin-top: 56px; background: var(--green); color: var(--ink); border-radius: var(--r); padding: 34px 22px 34px; display: grid; gap: 20px; }
 .quiz-kicker { display: inline-block; font-size: 13px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 14px; background: var(--ink); color: var(--white); padding: 6px 14px; border-radius: 99px; }
 .quiz h3 { font-size: clamp(32px, 4.4vw, 56px); margin-bottom: 14px; }
 .quiz-text p:not(.quiz-kicker) { max-width: 22em; font-size: 18px; font-weight: 800; margin-bottom: 22px; }
-.nest { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; align-items: end; }
-.nest li { position: relative; }
-.nest span { position: relative; display: block; aspect-ratio: 1; border-radius: 50%; background: var(--white); clip-path: inset(-60% 0 0 0 round 0 0 999px 999px); }
-.nest img { position: absolute; bottom: 0; width: 124%; left: -12%; height: auto; max-width: none; transform-origin: 50% 100%; transition: transform .6s var(--ease); }
+.nest { display: flex; flex-wrap: wrap; justify-content: center; gap: 64px 5%; padding-top: 56px; }
+.nest li { width: 30%; display: grid; justify-items: center; }
+.nest span { position: relative; display: block; width: 100%; aspect-ratio: 1; border-radius: 50%; background: var(--white); clip-path: inset(-60% 0 0 0 round 0 0 999px 999px); }
+.nest img { position: absolute; bottom: 0; width: 130%; left: -15%; height: auto; max-width: none; transform-origin: 50% 100%; transition: transform .6s var(--ease); }
 .js .quiz .nest img { transform: translateY(70%); }
 .js .quiz.in .nest img { transform: none; }
 .quiz.in .nest li:nth-child(1) img { transition-delay: .15s; }
@@ -288,7 +292,8 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 .quiz.in .nest li:nth-child(3) img { transition-delay: .45s; }
 .quiz.in .nest li:nth-child(4) img { transition-delay: .6s; }
 .quiz.in .nest li:nth-child(5) img { transition-delay: .75s; }
-.nest b { position: absolute; left: 50%; bottom: -12px; translate: -50% 0; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--ink); color: var(--sun); font-weight: 900; font-size: 14px; }
+.nest b { position: relative; z-index: 1; margin-top: -17px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: var(--sun); font-weight: 900; font-size: 16px; }
+.nest em { margin-top: 8px; font-style: normal; font-weight: 900; font-size: 16px; line-height: 1.2; text-align: center; }
 
 /* ---------- 04 the new home ---------- */
 .s4 { background: var(--white); padding: 90px 0 100px; }
@@ -303,7 +308,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 .say footer span { font-size: 13px; font-weight: 700; color: var(--soft); }
 
 /* the rest come as cards in the post: photo and words on one sheet */
-.cards { display: grid; gap: 26px; margin-top: 50px; }
+.cards { display: grid; grid-auto-rows: 1fr; gap: 26px; margin-top: 50px; }
 .card { display: grid; background: var(--paper); border-radius: 26px; overflow: hidden; border: 2px solid var(--line); transition: rotate .5s var(--ease), translate .5s var(--ease); }
 .card:hover { rotate: 0deg; translate: 0 -6px; }
 .card-pic { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; }
@@ -320,8 +325,8 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 .s5 { padding: 90px 0 110px; }
 .s5-grid { display: grid; gap: 54px; }
 .s5 h2 { margin-bottom: 30px; }
-.reads li { border-top: 2px solid var(--line); }
-.reads li:last-child { border-bottom: 2px solid var(--line); }
+.reads { display: grid; grid-auto-rows: 1fr; border-bottom: 2px solid var(--line); }
+.reads li { display: grid; border-top: 2px solid var(--line); }
 .reads a { display: grid; grid-template-columns: 76px 1fr auto; align-items: center; gap: 16px; padding: 16px 0; font-weight: 800; font-size: 18px; line-height: 1.32; transition: padding .4s var(--ease); }
 .reads img { width: 76px; height: 76px; object-fit: cover; border-radius: 50% 14px 50% 14px; transition: border-radius .5s var(--ease), transform .5s var(--ease); }
 .reads small { display: block; font-size: 12px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-ink); margin-bottom: 4px; }
@@ -379,7 +384,8 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .flock { overflow: visible; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
   .bird { width: auto; }
   .quiz { padding: 48px 44px; }
-  .nest { gap: 16px; }
+  .nest { flex-wrap: nowrap; gap: 3%; padding-top: 70px; }
+  .nest li { width: auto; flex: 1 1 0; }
   .home-pic { aspect-ratio: 16 / 9; }
   .say { position: absolute; left: 28px; bottom: 28px; width: min(480px, 60%); margin: 0; }
   .cards { grid-template-columns: 1fr 1fr; }
@@ -390,8 +396,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .card:nth-child(3) blockquote p { font-size: clamp(22px, 2.6vw, 32px); font-weight: 900; line-height: 1.32; }
   .chaos { padding: 190px 40px 60px; min-height: 520px; }
   .toys img { height: 180px; }
-  .chaos-text { max-width: 52%; }
-  .chaos::before { -webkit-mask-image: linear-gradient(100deg, transparent 46%, #000 74%); mask-image: linear-gradient(100deg, transparent 46%, #000 74%); }
+  .chaos-text { max-width: 52%; padding: 28px 30px 30px; }
   .duo { width: 46%; bottom: 16px; }
   .boom-a { left: auto; right: 44%; bottom: 190px; font-size: 20px; }
   .boom-b { bottom: 230px; font-size: 20px; }
@@ -403,7 +408,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   :root { --gut: 96px; }
   body { font-size: 18px; }
 
-  .top { top: 38px; left: 44px; right: 44px; grid-template-columns: auto 1fr auto; gap: 30px; padding: 8px 10px 8px 24px; border-radius: 99px; }
+  .top { top: 38px; left: 44px; right: 44px; max-width: 1592px; margin-inline: auto; grid-template-columns: auto 1fr auto; gap: 30px; padding: 8px 10px 8px 24px; border-radius: 99px; }
   .brand-v { font-size: 52px; }
   .brand-w { font-size: 15px; }
   .menu { grid-column: auto; grid-row: auto; justify-content: center; gap: 38px; font-size: 16px; overflow: visible; }
@@ -420,16 +425,16 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .rail-fill { width: 100%; transform-origin: top; transform: scaleY(var(--p)); }
 
   .s1 { padding: 20px; }
-  .s1-card { min-height: min(100svh - 40px, 900px); padding: 140px 44px 44px; justify-content: flex-end; background: linear-gradient(120deg, var(--white) 30%, var(--tint)); }
+  .s1-card { min-height: min(100svh - 40px, 900px); max-width: 1640px; margin-inline: auto; padding: 140px 44px 44px; justify-content: flex-end; background: linear-gradient(120deg, var(--white) 30%, var(--tint)); }
   /* the photo owns its half of the card, edge to edge: one clean curve, nothing blurred */
   .s1-photo { inset: 0 0 0 auto; width: 52%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 26%; border-radius: 42% 0 0 30% / 58% 0 0 42%; animation: none; }
   .s1-fade { display: none; }
   .s1-text { margin-top: 0; width: 46%; max-width: 760px; }
-  h1 { font-size: clamp(46px, 4.9vw, 100px); margin-bottom: 22px; }
+  h1 { font-size: clamp(46px, 4.9vw, 82px); margin-bottom: 22px; }
   .s1-lead { font-size: 20px; margin-bottom: 30px; }
   .s1-cta { margin-bottom: 36px; }
   .chips { gap: 12px; margin-bottom: 30px; }
-  .chips li { flex: 1 1 0; max-width: 150px; }
+  .chips li { flex: 1 1 0; max-width: 190px; }
   .chip-go { width: 56px; height: 56px; }
   .chip span { font-size: 15px; }
   .facts li { padding: 0 clamp(12px, 1.6vw, 28px); }
@@ -449,7 +454,8 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .sticker { left: -34px; font-size: 20px; padding: 18px 22px; }
 
   .chaos { margin-top: 110px; padding: 60px 56px 56px; min-height: 600px; display: flex; align-items: center; }
-  .chaos-text { max-width: 44%; }
+  .chaos-text { max-width: 45%; padding: 36px 38px 38px; }
+  .chaos::after { right: -8%; bottom: -90%; width: 76%; }
   .chaos-p { font-size: 20px; }
   .toys { left: 46%; right: 3%; }
   .toys li { width: 31%; margin-inline: -3.5%; }
@@ -482,9 +488,15 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   html:not(.js) .bird-info { opacity: 1; transform: none; padding: 16px; left: 8px; bottom: 8px; max-width: calc(100% - 16px); }
   html:not(.js) .bird-info h3 { font-size: 22px; }
 
-  .quiz { grid-template-columns: 1fr 1.5fr; align-items: center; gap: 32px; padding: 72px 64px 64px; margin-top: 90px; }
-  .nest { gap: 14px; padding-bottom: 14px; }
-  .nest b { width: 34px; height: 34px; font-size: 16px; bottom: -16px; }
+  .quiz { padding: 64px 64px 56px; margin-top: 90px; gap: 10px; }
+  .quiz-text { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-areas: "k ." "h p" "h b"; column-gap: 56px; align-items: end; }
+  .quiz-kicker { grid-area: k; justify-self: start; }
+  .quiz h3 { grid-area: h; margin-bottom: 0; }
+  .quiz-text p:not(.quiz-kicker) { grid-area: p; margin-bottom: 18px; }
+  .quiz-text .btn { grid-area: b; justify-self: start; }
+  .nest { gap: 4%; padding-top: 110px; }
+  .nest em { font-size: 20px; margin-top: 10px; }
+  .nest b { width: 40px; height: 40px; font-size: 18px; margin-top: -20px; }
 
   .s4 { padding: 130px 0 140px; }
   .s4-head { margin-bottom: 60px; }
@@ -493,7 +505,8 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .say p { font-size: 19px; }
   .cards { margin-top: 110px; gap: 34px; }
   .card:nth-child(-n+2) { grid-template-columns: 42% 1fr; }
-  .card:nth-child(-n+2) .card-pic { height: 100%; aspect-ratio: auto; min-height: 300px; }
+  .card { min-height: 300px; }
+  .card .card-pic { height: 0; min-height: 100%; aspect-ratio: auto; }
   .card blockquote { padding: 30px 30px 26px; }
   .card:nth-child(3) { grid-template-columns: 380px 1fr; }
   .card:nth-child(3) .card-pic { min-height: 280px; object-position: 50% 22%; }
@@ -516,7 +529,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   :root { --gut: 84px; }
   .menu { gap: 22px; }
   .s2-grid { gap: 60px; }
-  .quiz { padding: 48px; gap: 30px; }
+  .quiz { padding: 48px; }
   .tag { display: none; }
   .card:nth-child(-n+2) { grid-template-columns: 1fr; }
   .card:nth-child(-n+2) .card-pic { aspect-ratio: 4 / 3; min-height: 0; }
