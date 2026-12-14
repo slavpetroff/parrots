@@ -334,7 +334,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 .s5 h2 { margin-bottom: 30px; }
 .reads li { border-top: 2px solid var(--line); }
 .reads li:last-child { border-bottom: 2px solid var(--line); }
-.reads a { display: grid; grid-template-columns: 76px 1fr auto; align-items: center; gap: 16px; padding: 16px 0; font-weight: 800; font-size: 18px; line-height: 1.25; transition: padding .4s var(--ease); }
+.reads a { display: grid; grid-template-columns: 76px 1fr auto; align-items: center; gap: 16px; padding: 16px 0; font-weight: 800; font-size: 18px; line-height: 1.32; transition: padding .4s var(--ease); }
 .reads img { width: 76px; height: 76px; object-fit: cover; border-radius: 50% 14px 50% 14px; transition: border-radius .5s var(--ease), transform .5s var(--ease); }
 .reads small { display: block; font-size: 12px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-ink); margin-bottom: 4px; }
 .reads svg { color: var(--green-deep); transition: transform .3s var(--ease); }
@@ -356,6 +356,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 /* ---------- footer ---------- */
 .foot { background: var(--tint); padding: 26px 0 84px; font-size: 14.5px; }
 .foot-in { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 30px; }
+.foot .brand-v { color: var(--gold-ink); text-shadow: none; }
 .foot nav { display: flex; flex-wrap: wrap; gap: 6px 22px; color: var(--soft); font-weight: 800; }
 .foot nav a:hover { color: var(--ink); }
 
@@ -390,7 +391,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .card:nth-child(2) { rotate: 1deg; }
   .card:nth-child(3) { grid-column: 1 / -1; grid-template-columns: 300px 1fr; rotate: -.5deg; }
   .card:nth-child(3) .card-pic { height: 100%; aspect-ratio: auto; min-height: 220px; }
-  .card:nth-child(3) blockquote p { font-size: clamp(22px, 2.6vw, 32px); font-weight: 900; line-height: 1.25; }
+  .card:nth-child(3) blockquote p { font-size: clamp(22px, 2.6vw, 32px); font-weight: 900; line-height: 1.32; }
   .chaos { padding: 190px 40px 40px; min-height: 520px; }
   .toys img { height: 180px; }
   .chaos-text { max-width: 54%; }
