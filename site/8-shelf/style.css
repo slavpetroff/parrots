@@ -311,16 +311,27 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
 
 /* the rest come as cards in the post: photo and words on one sheet */
 .cards { display: grid; grid-auto-rows: 1fr; gap: 26px; margin-top: 50px; }
-.card { display: grid; background: var(--paper); border-radius: 26px; overflow: hidden; border: 2px solid var(--line); transition: rotate .5s var(--ease), translate .5s var(--ease); }
+/* each review is a letter: a photo, ruled paper, a stamp, a signature. A click opens it and the bird it is about looks over the top. */
+.card { position: relative; isolation: isolate; display: grid; border-radius: 26px; border: 2px solid var(--line); cursor: pointer; transition: rotate .5s var(--ease), translate .5s var(--ease), scale .55s var(--ease), box-shadow .55s var(--ease), border-color .3s; }
 .card:hover { rotate: 0deg; translate: 0 -6px; }
-.card-pic { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; }
-.card blockquote { padding: 22px 22px 20px; align-self: center; }
-.card blockquote p { font-weight: 800; font-size: 17.5px; line-height: 1.45; }
-.card blockquote footer { margin-top: 12px; font-family: var(--hand); font-weight: 700; font-size: 28px; line-height: 1; color: var(--green-deep); }
-.stamp { float: right; margin: 4px 4px 10px 18px; width: 62px; height: 72px; display: grid; place-items: center; background: var(--sun); border-radius: 6px; outline: 2px dashed var(--gold); outline-offset: 3px; rotate: 5deg; }
-.stamp img { width: 86%; max-height: 86%; object-fit: contain; }
-.card:nth-child(2) .stamp { background: var(--tint); rotate: -4deg; }
-.card:nth-child(3) .stamp { background: var(--green); }
+.card:focus-visible { outline: 3px solid var(--green-deep); outline-offset: 4px; }
+.card.open { rotate: 0deg; translate: 0 0; scale: 1.05; z-index: 5; border-color: var(--ink); box-shadow: 0 30px 60px rgba(22, 48, 27, .22); }
+.card-pic { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; border-radius: 24px 24px 0 0; }
+.card blockquote { --lh: 1.7; padding: 22px 22px 20px; background: var(--paper); border-radius: 0 0 24px 24px; display: flow-root; }
+.card blockquote p { font-weight: 800; font-size: 17.5px; line-height: var(--lh); background-image: linear-gradient(to bottom, transparent calc(100% - 2px), var(--line) calc(100% - 2px)); background-size: 100% calc(var(--lh) * 1em); }
+.card blockquote footer { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-family: var(--hand); font-weight: 700; font-size: 30px; line-height: 1.1; color: var(--green-deep); }
+.card blockquote footer small { font-family: var(--font); font-size: 13px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-ink); }
+.card blockquote footer span { margin-left: auto; font-family: var(--font); font-size: 13px; font-weight: 700; color: var(--soft); }
+.stamp { position: relative; float: right; margin: 0 0 12px 22px; width: 66px; rotate: 5deg; filter: drop-shadow(0 3px 5px rgba(22, 48, 27, .22)); }
+.stamp img { width: 100%; height: auto; }
+/* the postmark that cancels the stamp */
+.stamp::before { content: ""; position: absolute; left: -30px; bottom: -12px; width: 46px; height: 46px; border-radius: 50%; border: 2px solid rgba(22, 48, 27, .3); box-shadow: inset 0 0 0 4px var(--paper), inset 0 0 0 5.5px rgba(22, 48, 27, .3); rotate: -14deg; }
+.card:nth-child(2) .stamp { rotate: -4deg; }
+.card-bird { position: absolute; z-index: -1; top: 0; width: 120px; height: auto; max-width: none; transform: translateY(6%); transition: transform .7s var(--ease); pointer-events: none; }
+.card[data-side="left"] .card-bird { left: 7%; }
+.card[data-side="right"] .card-bird { right: 7%; }
+.card.open .card-bird { transform: translateY(-80%) rotate(-3deg); transition-delay: .18s; }
+.card[data-side="right"].open .card-bird { transform: translateY(-80%) rotate(3deg); }
 .s4-more { margin-top: 44px; text-align: center; }
 
 /* ---------- 05 we are here ---------- */
@@ -393,9 +404,11 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .cards { grid-template-columns: 1fr 1fr; }
   .card:nth-child(1) { rotate: -1deg; }
   .card:nth-child(2) { rotate: 1deg; }
-  .card:nth-child(3) { grid-column: 1 / -1; grid-template-columns: 300px 1fr; rotate: -.5deg; }
-  .card:nth-child(3) .card-pic { height: 100%; aspect-ratio: auto; min-height: 220px; }
-  .card:nth-child(3) blockquote p { font-size: clamp(22px, 2.6vw, 32px); font-weight: 900; line-height: 1.32; }
+  .card:nth-child(3) { grid-column: 1 / -1; grid-template-columns: 300px 1fr; grid-template-rows: minmax(0, 1fr); rotate: -.5deg; }
+  .card:nth-child(3) .card-pic { height: 0; min-height: 100%; aspect-ratio: auto; border-radius: 24px 0 0 24px; }
+  .card:nth-child(3) blockquote { --lh: 1.5; border-radius: 0 24px 24px 0; align-content: center; }
+  .card:nth-child(3) blockquote p { font-size: clamp(22px, 2.6vw, 32px); font-weight: 900; }
+  .card-bird { width: 150px; }
   .chaos { padding: 190px 40px 60px; min-height: 520px; }
   .toys img { height: 180px; }
   .chaos-text { max-width: 52%; padding: 28px 30px 30px; }
@@ -516,14 +529,17 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .say { left: 44px; bottom: -44px; width: 520px; padding: 30px 32px; }
   .say p { font-size: 19px; }
   .cards { margin-top: 110px; gap: 34px; }
-  .card:nth-child(-n+2) { grid-template-columns: 42% 1fr; }
+  .card:nth-child(-n+2) { grid-template-columns: 42% 1fr; grid-template-rows: minmax(0, 1fr); }
   .card { min-height: 300px; }
-  .card .card-pic { height: 0; min-height: 100%; aspect-ratio: auto; }
+  .card .card-pic { height: 0; min-height: 100%; aspect-ratio: auto; border-radius: 24px 0 0 24px; }
+  .card blockquote { border-radius: 0 24px 24px 0; align-content: center; }
   .card blockquote { padding: 30px 30px 26px; }
   .card:nth-child(3) { grid-template-columns: 380px 1fr; }
-  .card:nth-child(3) .card-pic { min-height: 280px; object-position: 50% 22%; }
+  .card:nth-child(3) .card-pic { object-position: 50% 22%; }
   .card:nth-child(3) blockquote { padding: 40px 48px; }
-  .stamp { width: 74px; height: 86px; }
+  .stamp { width: 84px; }
+  .card-bird { width: 170px; }
+  .card:nth-child(3).open { scale: 1.03; }
   .s4-more { margin-top: 60px; }
 
   .s5 { padding: 130px 0 150px; }
@@ -543,8 +559,9 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   .s2-grid { gap: 60px; }
   .quiz { padding: 48px; }
   .tag { display: none; }
-  .card:nth-child(-n+2) { grid-template-columns: 1fr; }
-  .card:nth-child(-n+2) .card-pic { aspect-ratio: 4 / 3; min-height: 0; }
+  .card:nth-child(-n+2) { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .card:nth-child(-n+2) .card-pic { height: auto; aspect-ratio: 4 / 3; min-height: 0; border-radius: 24px 24px 0 0; }
+  .card:nth-child(-n+2) blockquote { border-radius: 0 0 24px 24px; }
 }
 
 /* ---------- calm mode ---------- */
@@ -559,6 +576,7 @@ h1 { font-size: clamp(36px, 10.6vw, 92px); margin-bottom: 18px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .rv, .js .pop-a, .js .chaos .duo { opacity: 1; transform: none; }
+  .card, .card-bird { transition: none; }
   .peek-front { animation: none; transform: translateY(8%); }
   .peek-back { animation: none; transform: translateY(18%) rotate(4deg); }
   .js .chaos .boom { scale: 1; }

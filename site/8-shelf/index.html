@@ -246,31 +246,34 @@
       </figure>
 
       <div class="cards">
-        <article class="card rv">
+        <article class="card rv" tabindex="0" role="button" aria-expanded="false" data-side="left">
+          <img class="card-bird" src="../shared/photos/gen/quiz-korela.webp" loading="lazy" width="1024" height="1024" alt="" aria-hidden="true">
           <img class="card-pic" src="../shared/photos/korela-na-kitarata.webp" loading="lazy" width="1047" height="1400"
                alt="Корела, кацнала на грифа на китара, докато стопанинът свири">
           <blockquote>
-            <span class="stamp" aria-hidden="true"><img src="../shared/photos/cut-korela-na-pianoto.webp" loading="lazy" width="762" height="610" alt=""></span>
+            <span class="stamp" aria-hidden="true"><img src="../shared/photos/gen/stamp-korela.webp" loading="lazy" alt=""></span>
             <p>„Изключително сме благодарни на Влади за нашето социализирано корелче, за безпроблемната комуникация и всички полезни съвети!“</p>
-            <footer>Меги Наумова</footer>
+            <footer><small>от</small> Меги Наумова <span>отзив във Facebook</span></footer>
           </blockquote>
         </article>
-        <article class="card rv">
+        <article class="card rv" tabindex="0" role="button" aria-expanded="false" data-side="right">
+          <img class="card-bird" src="../shared/photos/gen/bust-perla.webp" loading="lazy" width="1024" height="1024" alt="" aria-hidden="true">
           <img class="card-pic" src="../shared/photos/korela-na-pianoto.webp" loading="lazy" width="960" height="720"
                alt="Корела се разхожда по клавишите на пиано">
           <blockquote>
-            <span class="stamp" aria-hidden="true"><img src="../shared/photos/cut-valnist-papagal-sin.webp" loading="lazy" width="452" height="702" alt=""></span>
+            <span class="stamp" aria-hidden="true"><img src="../shared/photos/gen/stamp-perla.webp" loading="lazy" alt=""></span>
             <p>„Всички те са в отлично здраве, изключително социални и продължават да търсят човека, независимо, че са част от едно по-голямо ято.“</p>
-            <footer>Nikolina Radivoeva</footer>
+            <footer><small>от</small> Nikolina Radivoeva <span>отзив във Facebook</span></footer>
           </blockquote>
         </article>
-        <article class="card rv">
+        <article class="card rv" tabindex="0" role="button" aria-expanded="false" data-side="right">
+          <img class="card-bird" src="../shared/photos/gen/bust-lutino.webp" loading="lazy" width="1024" height="1024" alt="" aria-hidden="true">
           <img class="card-pic" src="../shared/photos/korela-lutino-na-shaha.webp" loading="lazy" width="1084" height="1451"
                alt="Жълта корела сред фигурите на шахматна дъска">
           <blockquote>
-            <span class="stamp" aria-hidden="true"><img src="../shared/photos/cut-dva-valnisti-papagala.webp" loading="lazy" width="854" height="619" alt=""></span>
+            <span class="stamp" aria-hidden="true"><img src="../shared/photos/gen/stamp-lutino.webp" loading="lazy" alt=""></span>
             <p>„Аз мога само да ви благодаря за цялото вълнение и радост, която ни дарихте!“</p>
-            <footer>Anna Aleksandrova Buneva</footer>
+            <footer><small>от</small> Anna Aleksandrova Buneva <span>отзив във Facebook</span></footer>
           </blockquote>
         </article>
       </div>
@@ -431,6 +434,23 @@
     place();
 
     // the shelves: the one you point at opens; it turns by itself until you touch it
+    // a letter opens on a click and closes on a click elsewhere, on Escape, or when the page scrolls on
+    var letters = [].slice.call(document.querySelectorAll('.card'));
+    var openAt = 0;
+    function shut() { letters.forEach(function (c) { c.classList.remove('open'); c.setAttribute('aria-expanded', 'false'); }); }
+    letters.forEach(function (c) {
+      function flip() {
+        var was = c.classList.contains('open');
+        shut();
+        if (!was) { c.classList.add('open'); c.setAttribute('aria-expanded', 'true'); openAt = window.scrollY; }
+      }
+      c.addEventListener('click', function (e) { e.stopPropagation(); flip(); });
+      c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+    });
+    document.addEventListener('click', shut);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') shut(); });
+    window.addEventListener('scroll', function () { if (Math.abs(window.scrollY - openAt) > 90) shut(); }, { passive: true });
+
     var flock = document.querySelector('.flock');
     var birds = [].slice.call(flock.querySelectorAll('.bird'));
     var at = 0, timer = null;
