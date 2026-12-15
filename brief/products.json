@@ -1,0 +1,546 @@
+[
+ {
+  "slug": "hagen-gourmet-smes-ot-semena-za-koreli-i-malki-papagali",
+  "name": "Gourmet – Премиум смес от семена за корели и малки папагали",
+  "short": "Gourmet",
+  "brand": "Hagen",
+  "meta": "1,13 кг",
+  "price": "12,58",
+  "shelf": "hrani",
+  "birds": [
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "lafeber-classic-nutri-berries-za-koreli-i-malki-papagali",
+  "name": "Classic Nutri-Berries – Пълноценна храна за корели и малки папагали",
+  "short": "Classic Nutri-Berries",
+  "brand": "Lafeber",
+  "meta": "284 гр",
+  "price": "13,20",
+  "shelf": "hrani",
+  "birds": [
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "lafeber-tropical-fruit-nutri-berries-za-koreli-i-malki-papagali",
+  "name": "Tropical Fruit Nutri-Berries – Пълноценна храна с тропически плодове за корели и малки папагали",
+  "short": "Tropical Fruit Nutri-Berries",
+  "brand": "Lafeber",
+  "meta": "284 гр",
+  "price": "14,26",
+  "shelf": "hrani",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "kletka-papagali-otvaryaem-pokriv-1902-61-45-92cm",
+  "name": "Клетка за папагали с отваряем покрив",
+  "short": "Клетка за папагали с отваряем покрив",
+  "brand": "",
+  "meta": "7 кг",
+  "price": "105,00",
+  "shelf": "dom",
+  "birds": [
+   "korela",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "kletka-papagali-puerto-riko-luks-66-38-60cm",
+  "name": "Клетка за папагали „Пуерто Рико Лукс“",
+  "short": "Клетка за папагали „Пуерто Рико Лукс“",
+  "brand": "",
+  "meta": "5 кг",
+  "price": "75,00",
+  "shelf": "dom",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "kupichka-hrana-voda-papagali-inoks-vintovo-zakrepvane-150ml",
+  "name": "Купичка за храна и вода за папагали от инокс с винтово закрепване – 150 мл",
+  "short": "Купичка за храна и вода за папагали от инокс с винтово закрепване – 150 мл",
+  "brand": "",
+  "meta": "80 гр",
+  "price": "2,47",
+  "shelf": "dom",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "pisane-transportna-kletka-malki-ptici-aksesoari-30-23-39",
+  "name": "Транспортна клетка за малки птици",
+  "short": "Транспортна клетка за малки птици",
+  "brand": "",
+  "meta": "900 гр",
+  "price": "11,33",
+  "shelf": "dom",
+  "birds": [
+   "valnist"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "back-zoo-nature-malka-darvena-platforma-kacane-papagali-10cm",
+  "name": "Малка дървена платформа за кацане за папагали – 10 × 7,5 см",
+  "short": "Малка дървена платформа за кацане за папагали – 10 × 7,5 см",
+  "brand": "Back Zoo Nature",
+  "meta": "120 гр",
+  "price": "3,79",
+  "shelf": "dom",
+  "birds": [
+   "valnist"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "back-zoo-nature-vulkanichen-kamak-klun-nokti-papagali-8x8cm",
+  "name": "Вулканичен камък за клюн и нокти на папагали – 8 × 8 см",
+  "short": "Вулканичен камък за клюн и нокти на папагали – 8 × 8 см",
+  "brand": "Back Zoo Nature",
+  "meta": "80 гр",
+  "price": "6,38",
+  "shelf": "dom",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ },
+ {
+  "slug": "back-zoo-nature-sredna-korkova-kacalka-papagali-30cm",
+  "name": "Средна коркова кацалка за папагали – 30 см",
+  "short": "Средна коркова кацалка за папагали – 30 см",
+  "brand": "Back Zoo Nature",
+  "meta": "Приблизително 275 гр",
+  "price": "8,95",
+  "shelf": "dom",
+  "birds": [],
+  "birds_from": "open"
+ },
+ {
+  "slug": "back-zoo-nature-malka-korkova-kacalka-papagali-30cm",
+  "name": "Малка коркова кацалка за папагали – 30 см",
+  "short": "Малка коркова кацалка за папагали – 30 см",
+  "brand": "Back Zoo Nature",
+  "meta": "Приблизително 150 гр",
+  "price": "7,56",
+  "shelf": "dom",
+  "birds": [],
+  "birds_from": "open"
+ },
+ {
+  "slug": "back-zoo-nature-kamenna-kacalka-malki-ptici-12cm-18mm",
+  "name": "Каменна кацалка за малки декоративни птици – 12 см",
+  "short": "Каменна кацалка за малки декоративни птици – 12 см",
+  "brand": "Back Zoo Nature",
+  "meta": "100 гр",
+  "price": "7,90",
+  "shelf": "dom",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ },
+ {
+  "slug": "back-zoo-nature-golyama-korkova-platforma-kacane-davchene-papagali",
+  "name": "Голяма коркова платформа за кацане и дъвчене за папагали",
+  "short": "Голяма коркова платформа за кацане и дъвчене за папагали",
+  "brand": "Back Zoo Nature",
+  "meta": "Приблизително 145 гр",
+  "price": "10,32",
+  "shelf": "dom",
+  "birds": [],
+  "birds_from": "open"
+ },
+ {
+  "slug": "visyashta-igrachka-papagali-tsvetni-kubcheta-topcheta-zvanche",
+  "name": "Висяща играчка за папагали с цветни кубчета, топчета и звънче",
+  "short": "Висяща играчка за папагали с цветни кубчета, топчета и звънче",
+  "brand": "",
+  "meta": "40 гр",
+  "price": "3,58",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "visyashta-igrachka-papagali-tsvetni-topcheta-diskove-vazheta",
+  "name": "Висяща играчка за папагали с цветни топчета, дискове и въжета",
+  "short": "Висяща играчка за папагали с цветни топчета, дискове и въжета",
+  "brand": "",
+  "meta": "60 гр",
+  "price": "4,80",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "visyashta-igrachka-papagali-ovalni-elementi-topcheta-tri-zvancheta",
+  "name": "Висяща играчка за папагали с цветни овални елементи, топчета и три звънчета",
+  "short": "Висяща играчка за папагали с цветни овални елементи, топчета и три звънчета",
+  "brand": "",
+  "meta": "50 гр",
+  "price": "4,30",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "visyashta-igrachka-papagali-tsvetni-kubcheta-topcheta-tri-zvancheta",
+  "name": "Висяща играчка за папагали с цветни кубчета, топчета и три звънчета",
+  "short": "Висяща играчка за папагали с цветни кубчета, топчета и три звънчета",
+  "brand": "",
+  "meta": "90 гр",
+  "price": "5,62",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "visyashta-igrachka-papagali-tsvetni-topcheta-dve-razkloneniya",
+  "name": "Висяща играчка за папагали с цветни топчета и две разклонения",
+  "short": "Висяща играчка за папагали с цветни топчета и две разклонения",
+  "brand": "",
+  "meta": "30 гр",
+  "price": "3,29",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "visyashta-igrachka-papagali-darveno-topche-verizhka-zvanche",
+  "name": "Висяща играчка за папагали с дървено топче, метална верижка и звънче",
+  "short": "Висяща играчка за папагали с дървено топче, метална верижка и звънче",
+  "brand": "",
+  "meta": "40 гр",
+  "price": "2,47",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "tsvetna-lyulka-papagali-darveni-topcheta-dve-zvancheta",
+  "name": "Цветна люлка за папагали с дървени топчета и две звънчета",
+  "short": "Цветна люлка за папагали с дървени топчета и две звънчета",
+  "brand": "",
+  "meta": "70 гр",
+  "price": "5,42",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "visyashta-igrachka-papagali-tsvetni-topcheta-diskove",
+  "name": "Висяща играчка за папагали с цветни топчета и дискове",
+  "short": "Висяща играчка за папагали с цветни топчета и дискове",
+  "brand": "",
+  "meta": "50 гр",
+  "price": "4,90",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "visyashta-igrachka-ptici-tri-verizhki-topcheta-zvancheta",
+  "name": "Висяща играчка за птици с три верижки, цветни топчета и звънчета",
+  "short": "Висяща играчка за птици с три верижки, цветни топчета и звънчета",
+  "brand": "",
+  "meta": "40 гр",
+  "price": "3,07",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "dvoyna-visyashta-igrachka-halki-topcheta-zvancheta-ptici",
+  "name": "Двойна висяща играчка с халки, цветни топчета и звънчета за птици",
+  "short": "Двойна висяща играчка с халки, цветни топчета и звънчета за птици",
+  "brand": "",
+  "meta": "100 гр",
+  "price": "7,56",
+  "shelf": "igra",
+  "birds": [
+   "valnist"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "dvoyna-lyulka-ptici-plastmasovi-topcheta-zvancheta",
+  "name": "Двойна люлка за птици с цветни топчета и звънчета",
+  "short": "Двойна люлка за птици с цветни топчета и звънчета",
+  "brand": "",
+  "meta": "100 гр",
+  "price": "9,19",
+  "shelf": "igra",
+  "birds": [
+   "valnist"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "luxury-parrot-toys-igrachka-papagali-zhabeshko-choveche-0124",
+  "name": "Играчка за папагали „Жабешко човече“",
+  "short": "Играчка за папагали „Жабешко човече“",
+  "brand": "Luxury Parrot Toys",
+  "meta": "300 гр",
+  "price": "15,89",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ },
+ {
+  "slug": "luxury-parrot-toys-golyama-igrachka-papagali-lovets-na-sanishta-0042",
+  "name": "Голяма играчка за папагали „Ловец на сънища“",
+  "short": "Голяма играчка за папагали „Ловец на сънища“",
+  "brand": "Luxury Parrot Toys",
+  "meta": "300 гр",
+  "price": "15,89",
+  "shelf": "igra",
+  "birds": [],
+  "birds_from": "size"
+ },
+ {
+  "slug": "luxury-parrot-toys-igrachka-papagali-slanchogledi-0086",
+  "name": "Играчка за папагали „Слънчогледи“",
+  "short": "Играчка за папагали „Слънчогледи“",
+  "brand": "Luxury Parrot Toys",
+  "meta": "390 гр",
+  "price": "15,89",
+  "shelf": "igra",
+  "birds": [],
+  "birds_from": "size"
+ },
+ {
+  "slug": "luxury-parrot-toys-pleten-lovets-na-sanishta-igrachka-papagali-0079",
+  "name": "Плетена играчка за папагали „Ловец на сънища“",
+  "short": "Плетена играчка за папагали „Ловец на сънища“",
+  "brand": "Luxury Parrot Toys",
+  "meta": "150 гр",
+  "price": "9,12",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "luxury-parrot-toys-visyashta-igrachka-tsvetni-halki-papagali-0096",
+  "name": "Висяща играчка с цветни халки за папагали",
+  "short": "Висяща играчка с цветни халки за папагали",
+  "brand": "Luxury Parrot Toys",
+  "meta": "150 гр",
+  "price": "12,45",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ },
+ {
+  "slug": "luxury-parrot-toys-kokosova-igrachka-papagali-zatamnenie-0027",
+  "name": "Кокосова играчка за папагали „Затъмнение“",
+  "short": "Кокосова играчка за папагали „Затъмнение“",
+  "brand": "Luxury Parrot Toys",
+  "meta": "500 гр",
+  "price": "13,65",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ },
+ {
+  "slug": "luxury-parrot-toys-zvezda-i-topcheta-igrachka-papagali-0072",
+  "name": "Играчка за папагали „Звезда и топчета“",
+  "short": "Играчка за папагали „Звезда и топчета“",
+  "brand": "Luxury Parrot Toys",
+  "meta": "150 гр",
+  "price": "9,12",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ },
+ {
+  "slug": "luxury-parrot-toys-igrachka-malki-sredni-papagali-lpt-0059",
+  "name": "Играчка за малки и средни папагали",
+  "short": "Играчка за малки и средни папагали",
+  "brand": "Luxury Parrot Toys",
+  "meta": "150 гр",
+  "price": "12,45",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ },
+ {
+  "slug": "luxury-parrot-toys-darvena-igrachka-papagali-gasenitsa",
+  "name": "Дървена играчка за папагали „Гъсеница“",
+  "short": "Дървена играчка за папагали „Гъсеница“",
+  "brand": "Luxury Parrot Toys",
+  "meta": "220 гр",
+  "price": "9,12",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ },
+ {
+  "slug": "luxury-parrot-toys-igrachka-papagali-zvezda-lpt-0070",
+  "name": "Играчка за папагали „Звезда“ – 23 см",
+  "short": "Играчка за папагали „Звезда“ – 23 см",
+  "brand": "Luxury Parrot Toys",
+  "meta": "150 гр",
+  "price": "13,68",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ },
+ {
+  "slug": "luxury-parrot-toys-igrachka-papagali-polovin-luna-malka-lpt-0133",
+  "name": "Играчка за папагали „Половин луна“ – малък размер",
+  "short": "Играчка за папагали „Половин луна“ – малък размер",
+  "brand": "Luxury Parrot Toys",
+  "meta": "200 гр",
+  "price": "6,21",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ },
+ {
+  "slug": "back-zoo-nature-kokosova-kula-koshnichki-tarsene-hrana-papagali-35cm",
+  "name": "Кокосова кула с кошнички за търсене на храна за папагали – 35 см",
+  "short": "Кокосова кула с кошнички за търсене на храна за папагали – 35 см",
+  "brand": "Back Zoo Nature",
+  "meta": "185 гр",
+  "price": "8,98",
+  "shelf": "igra",
+  "birds": [
+   "valnist"
+  ],
+  "birds_from": "named"
+ },
+ {
+  "slug": "back-zoo-nature-borova-shisharka-tarsene-hrana-igra-papagali-17cm",
+  "name": "Голяма борова шишарка за търсене на храна и игра за папагали – 17 см",
+  "short": "Голяма борова шишарка за търсене на храна и игра за папагали – 17 см",
+  "brand": "Back Zoo Nature",
+  "meta": "100 гр",
+  "price": "5,11",
+  "shelf": "igra",
+  "birds": [
+   "valnist",
+   "korela",
+   "nerazdelka",
+   "pirura"
+  ],
+  "birds_from": "size"
+ }
+]

@@ -220,3 +220,45 @@ Second pass (2026-12-14): no imperative lines (he does not like commands). „Ч
 became „Оставаме до теб. И след първия ден.“; buttons say where they lead („Към теста“,
 „Към контактите“, „Имаш въпрос?“). The cut-out birds in section 2, the comic panel and the quiz
 were replaced with generated pictures (`site/shared/photos/gen/`); the owner must approve them.
+
+## Positioning (owner's notes, 2026-12-15)
+
+- Who: two partners. One studied veterinary medicine (secondary school), the other molecular
+  biology (university). The exact public wording of their education is NOT confirmed: ask
+  the owner before it goes on a page.
+- What they are: specialists in birds. A specialised shop for birds, with focus on small
+  and medium parrots. Other cage birds come later: finches, canaries, parrotlets.
+- How they keep birds: between a pet at home and a large farm. Care as at home, but with
+  numbers and a standard: vaccination, probiotics, selective breeding, hand feeding.
+  The bird is not goods. The aim is a healthy, hand-fed bird that becomes a good pet with
+  little training.
+- Why the shop leads and the birds do not: birds are seasonal (the pyrrhura, for example),
+  people often wait six months. If the site promises birds, people ask for what is not there.
+  Products are simple to deliver and they choose them with a specialist's eye.
+- How they sell: teaching and emotion. An article shows the better choice, the shop gives it.
+- The main idea of the shop: pick your bird, see all for it. Food, vitamins, treats,
+  perches, toys, then articles and reviews for that bird, and last "if you want a chick".
+  One page per species also works for search.
+- Trade: they will work with pet shops and wholesale clients. A vet partner in Sofia with
+  preferences for their clients; a partner in Burgas.
+- Future: a large farm with a section per species.
+- Law: return policy and all consumer rights must be easy to see on the site.
+
+## Pages of look 9 (decided 2026-12-15)
+
+Each page has one job. Nothing is on a page only to fill it.
+
+| Page | Folder in `site/9-flock/` | Job |
+|---|---|---|
+| Home | `index.html` | The hook. Sends the visitor to "pick your bird". |
+| All for one bird | `za/<bird>/` | The heart. Shelves for this bird only, its articles, its reviews, the chick last. |
+| Shop | `magazin/` | Pick by bird first, by shelf second. |
+| Product | `produkt/<slug>/` | For which birds it is, and why they chose it. |
+| Breeding centre | `razvadnik/` | How the birds grow up. Seasons and waiting, said plainly. Inquiry, no price. |
+| Articles | `statii/` | Teach. Each article ends with the right products. |
+| About | `za-nas/` | The two partners and where they go. |
+| Contact | `kontakti/` | Form with a topic. The phone is here only. A line for pet shops. |
+| Your rights | `prava/` | Delivery, 14-day return, refunds, terms. Linked from every page. |
+
+Which product is for which bird: the live site says it only inside each product page.
+The mapping in look 9 is read from those pages; the owner must check it.
