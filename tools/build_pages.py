@@ -185,13 +185,13 @@ def hub_valnist():
     r, p = "../../", "../../../shared/photos/"
     mine = [g for g in GOODS if "valnist" in g["birds"]]
     shelves = [
-        ("hrani", "01 · Храна", "Какво да има <mark>в купичката.</mark>",
+        ("hrani", "Храна", "Какво да има <mark>в купичката.</mark>",
          "Хранене само със семена често води до недостиг на определени витамини и минерали и до прекомерен прием на мазнини.",
          "Пълният каталог с храни се подрежда в момента."),
-        ("dom", "02 · Дом", "Клетка, кацалки <mark>и купички.</mark>",
+        ("dom", "Дом", "Клетка, кацалки <mark>и купички.</mark>",
          "При избора на клетка е добре да се предпочита по-голяма хоризонтална дължина, а не само височина. Кацалките да са естествени, с различен диаметър.",
          ""),
-        ("igra", "03 · Игра", "За да има <mark>какво да прави.</mark>",
+        ("igra", "Игра", "За да има <mark>какво да прави.</mark>",
          "Играчките трябва да насърчават движение, търсене на храна, изследване и безопасно дъвчене. Не бива клетката да се претрупва.",
          ""),
     ]
@@ -228,8 +228,7 @@ def hub_valnist():
       <div class="hub-top">
         <div>
           <p class="crumbs"><a href="{r}index.html">Начало</a><i aria-hidden="true">›</i><a href="{r}magazin/">Магазин</a><i aria-hidden="true">›</i><span>Вълнист папагал</span></p>
-          <p class="kick">Всичко за</p>
-          <h1>Вълнистия <mark>папагал.</mark></h1>
+          <h1>Всичко за <mark>вълнистия</mark> <mark>папагал.</mark></h1>
           <p class="pg-lead">Малък по размер, но с голям характер. Тук е само това, което е за него: храната, домът и играта му.</p>
           <ul class="facts">
             <li><b>17–20 см</b><span>дължина на тялото</span></li>
@@ -256,7 +255,6 @@ def hub_valnist():
     <div class="wrap">
       <div class="learn-grid">
         <div>
-          <p class="kick rv">Прочети, преди да избереш</p>
           <h2 class="rv">Знанието е <mark>първата грижа.</mark></h2>
           <ul class="reads">
             <li class="rv"><a href="{LIVE}/statii/valnisto-papagalche-u-doma">
@@ -271,7 +269,7 @@ def hub_valnist():
           </ul>
         </div>
         <div>
-          <p class="kick rv">Питат ни най-често</p>
+          <h3 class="faq-h rv">Питат ни най-често</h3>
           <div class="faq rv">
             <details><summary>Какво трябва да яде вълнистият папагал?</summary>
               <p>Подходящата диета включва балансирана основна храна, безопасни пресни зеленчуци, контролирани количества семена и малки порции плодове. Постоянният достъп до чиста вода е задължителен.</p></details>
@@ -341,7 +339,6 @@ def shop():
   <section class="pg step">
     <div class="pg-card">{top(r, p)}
       <p class="crumbs"><a href="{r}index.html">Начало</a><i aria-hidden="true">›</i><span>Магазин</span></p>
-      <p class="kick">Магазин за папагали</p>
       <h1>За коя птица <mark>пазаруваш?</mark></h1>
       <p class="pg-lead">Избери я и ще видиш само това, което е за нея. Без да се чудиш дали размерът, храната или играчката са подходящи.</p>
       {"".join(picks)}
@@ -355,7 +352,7 @@ def shop():
         <span><b>Всичко за вълнистия папагал</b>Рафтовете му, статиите и съветите на едно място.</span>{ARROW}
       </a>
       <div class="shop-bar">
-        <p class="shop-now" id="shop-now" aria-live="polite">Всичко в магазина<small><span id="shop-count">{len(GOODS)}</span> продукта</small></p>
+        <h2 class="shop-now" id="shop-now" aria-live="polite">Всичко в магазина<small>{len(GOODS)} продукта</small></h2>
         <div class="fchips" role="group" aria-label="Рафт">{chips}</div>
       </div>
       <ul class="goods" id="goods">
@@ -426,9 +423,9 @@ def product_lafeber():
       <div class="pd">
         <div class="pd-pic"><img src="{p}shop/{slug}.webp" width="600" height="600" alt="Опаковка Lafeber Tropical Fruit Nutri-Berries, 284 грама"></div>
         <div>
-          <p class="kick">Lafeber · 284 гр</p>
           <h1>Tropical Fruit Nutri-Berries</h1>
           <p class="pd-sub">Пълноценна храна с тропически плодове за корели и малки папагали</p>
+          <p class="pd-brand">Lafeber · 284 гр</p>
           <ul class="pd-points">
             <li>Пълноценна храна с истински парченца папая, ананас и манго</li>
             <li>Обогатена с витамини, минерали и есенциални мастни киселини</li>

@@ -29,7 +29,7 @@
 .pick-face img { position: absolute; bottom: 0; left: -14%; width: 128%; max-width: none; height: auto; transform-origin: 50% 100%; transition: transform .45s var(--ease); }
 .pick a:hover .pick-face img, .pick button:hover .pick-face img { transform: translateY(-8%) rotate(-3deg); }
 .pick [aria-current] .pick-face, .pick [aria-pressed="true"] .pick-face { background: var(--sun); box-shadow: 0 0 0 3px var(--ink); }
-.pick-all .pick-face { display: grid; place-items: center; clip-path: none; font-weight: 900; font-size: 15px; color: var(--green-deep); }
+.pick-all .pick-face { display: grid; place-items: center; clip-path: none; font-weight: 900; font-size: 15px; color: var(--ink); }
 
 /* ---------- all for one bird: the top ---------- */
 .hub-top { display: grid; gap: 34px; }
@@ -123,6 +123,8 @@
 .pd-pic img { width: 100%; height: 100%; object-fit: contain; }
 .pd h1 { font-size: clamp(30px, 6vw, 50px); line-height: 1.08; margin-bottom: 8px; }
 .pd-sub { font-weight: 800; font-size: 18px; line-height: 1.35; color: var(--soft); margin-bottom: 18px; }
+.pd-brand { font-size: 14px; font-weight: 900; color: var(--gold-ink); margin: -8px 0 18px; }
+.faq-h { font-size: 24px; margin-bottom: 16px; }
 .pd-points { display: grid; gap: 8px; margin-bottom: 24px; }
 .pd-points li { position: relative; padding-left: 28px; font-weight: 700; line-height: 1.4; }
 .pd-points li::before { content: ""; position: absolute; left: 0; top: .38em; width: 14px; height: 14px; border-radius: 50%; background: var(--sun); border: 3px solid var(--ink); }
